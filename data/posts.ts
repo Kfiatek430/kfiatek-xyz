@@ -8,6 +8,14 @@ type Post = {
 
 const posts: Post[] = [
   {
+    slug: "requiem-dla-ofiar-przypadku",
+    title: "Requiem dla ofiar przypadku",
+    date: "27 listopada 2026",
+    categories: ["społeczeństwo", "pamięć"],
+    content:
+      "Wydarzenia, które niedawno rozegrały się na krakowskim Starym Mieście, z pewnością zasługują na to, by się przy nich zatrzymać. To, że doszło do nich na naszych ulicach, w miejscach, które mijamy niemal codziennie, daje tym bardziej do myślenia. Niejeden z nas pomyślał: a co, gdybym to ja stał wtedy na rogu Szczepańskiej i Sławkowskiej? Albo na Grodzkiej? Albo na Stradomskiej?\nAle nas tam nie było. Byliśmy gdzie indziej, kilka, kilkanaście albo kilkadziesiąt kilometrów dalej. Byliśmy bezpieczni.\nByli tam za to inni. Była malarka, matka czworga dzieci. Była wolontariuszka Szlachetnej Paczki. Emerytka opiekująca się starszą mamą. Turystka z północno-wschodniej Austrii. DJ ze Szkocji.\nTych ludzi nie powinno tam być i nie powinno ich to spotkać. Znaleźli się tam przypadkiem, w niewłaściwym miejscu i w niewłaściwym czasie. I za tę chwilę na krakowskich ulicach zapłacili życiem.\nDalszy ciąg tej historii wszyscy dobrze znamy. Bohaterską postawę dwóch policjantów, którzy powstrzymali zamachowca, zanim odebrał życie kolejnym osobom. Godną podziwu pracę chirurgów, którzy uratowali życie tym policjantom. Ogromną rzeszę ludzi, którzy pomagali poszkodowanym i rannym. Wreszcie Kraków i całą Polskę, które na ten jeden moment zapomniały o podziałach i zjednoczyły się wobec tej tragedii.\nA jednak, mimo wszystkiego, czego byliśmy świadkami, ci, którzy tego dnia stracili życie, nie będą dla nas symbolem tragedii. W naszym społeczeństwie, a jednocześnie w tym chorym świecie, w naszym mieście, a jednocześnie w Oranie naszych serc, na zawsze pozostaną symbolem nie strachu, lecz nadziei: nadziei na lepsze jutro i nadziei na pojednanie.",
+  },
+  {
     slug: "milosc-jako-dar-dostrzezenia-swiatla",
     title: "Miłość jako dar dostrzeżenia światła",
     categories: ["relacje międzyludzkie", "wiara"],
