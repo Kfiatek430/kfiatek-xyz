@@ -11,8 +11,7 @@ export default function Home() {
           godzinach biegam z rakietą po korcie - najczęściej badmintonową,
           chociaż ostatnimi czasy też z tenisową. Piszę o tematach
           społeczno-filozoficznych, a także redaguję polskojęzyczną Wikipedię.
-          Czasami uchwycę jakiś ładny kadr moim wysłużonym Nikonem. Jestem
-          katolikiem oraz członkiem Grup Apostolskich.
+          Czasami uchwycę jakiś ładny kadr moim wysłużonym Nikonem.
         </p>
       </div>
       <div className="flex-2 h-full flex flex-col gap-10">
